@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "harmonic-uncertainty-frame-geometry"
+version = "1.0.0"
+description = "Non-asymptotic harmonic analysis: four-tier Fourier uncertainty, spherical-angle concentration, joint derivative-Nikolskii, Babel-function l^1 recovery, and sharp Fejer/Gibbs envelopes"
+authors = [{name = "Lluis Eriksson", email = "editor@airr.science"}]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
